@@ -1,0 +1,1 @@
+// Fix SVG rendering pipeline
